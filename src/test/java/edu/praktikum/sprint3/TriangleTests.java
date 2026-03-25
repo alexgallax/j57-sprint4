@@ -17,7 +17,7 @@ public class TriangleTests {
         assertTrue(triangle.hasSideWithLength(expectedResult));
     }
 
-    @ParameterizedTest
+    @ParameterizedTest(name = "Треугольник имеет тип {0}")
     @EnumSource(TriangleType.class)
     public void hasTypeTest(TriangleType type) {
         Triangle triangle = new Triangle(3, 3, 3);
@@ -39,7 +39,7 @@ public class TriangleTests {
         );
     }
 
-    @ParameterizedTest
+    @ParameterizedTest(name = "Треугольник со сторонами {0}, {1}, {2} имеет площадь {3}")
     @CsvSource(
             value = {
                     "2,3,4,3",
@@ -51,7 +51,7 @@ public class TriangleTests {
         assertEquals(expectedResult, triangle.square());
     }
 
-    @ParameterizedTest
+    @ParameterizedTest(name = "Треугольник со сторонами {0}, {1}, {2} имеет площадь {3}")
     @CsvFileSource(resources = "/data.csv", numLinesToSkip = 1)
     public void maxSideTest(int side1, int side2, int side3, int expectedResult) {
         Triangle triangle = new Triangle(side1, side2, side3);
