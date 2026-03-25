@@ -5,7 +5,6 @@ import java.util.List;
 import static edu.praktikum.sprint3.TriangleType.EQUILATERAL;
 import static edu.praktikum.sprint3.TriangleType.ISOSCELES;
 
-// https://learngitbranching.js.org/
 public class Triangle {
 
     private final int side1;
